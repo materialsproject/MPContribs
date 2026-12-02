@@ -15,7 +15,7 @@ class ClusterMembership(BaseModel):
     clusterIndex: int = Field(
         ge=0,
         le=31,
-        description="Zero-based row position in the bound clusters table; not an X-label.",
+        description="Zero-based row position in the contribution's source clusters table; not an X-label.",
     )
     memberIndex: int = Field(
         ge=0,

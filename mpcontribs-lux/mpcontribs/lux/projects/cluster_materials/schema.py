@@ -1,4 +1,4 @@
-"""Pydantic schema for contributed cluster and cited flat-band results."""
+"""Cluster Materials main data and validation of source and membership tables."""
 
 from __future__ import annotations
 
@@ -152,7 +152,8 @@ class ClusterMaterial(BaseModel):
         default=None,
         description=(
             "Exact structure-origin task_id, saved once from Core and retrieved through materials.tasks. "
-            "Requires the mp- prefix for numeric and encoded task IDs. This is not the changing material identifier."
+            "Requires the mp- prefix for numeric and encoded task IDs. Pins the task structure "
+            "independently of the material's current Summary structure."
         ),
     )
 
@@ -229,7 +230,12 @@ def validate_material(
     cluster_groups: pd.DataFrame,
     cluster_memberships: pd.DataFrame | None = None,
 ) -> bool:
-    """Validate main data, both original tables, and optional viewer membership table."""
+    """Validate source tables and optional memberships for a pinned task structure.
+
+    Legacy and unavailable records may omit memberships and cluster symbols.
+    Supplied memberships require coreStructureId and a symbol on every cluster,
+    covering the point-group rows without assigning their X-labels to instances.
+    """
     cluster_rows = [
         Cluster.model_validate(row) for row in clusters.to_dict(orient="records")
     ]
@@ -294,6 +300,6 @@ def validate_material(
         if cluster.symbol is None:
             raise ValueError("Every cluster with memberships requires a symbol")
         observed.append(cluster.symbol)
-    if set(observed) != set(expected) or Counter(expected) - Counter(observed):
+    if Counter(expected) - Counter(observed):
         raise ValueError("Cluster symbols must cover the source point groups")
     return True

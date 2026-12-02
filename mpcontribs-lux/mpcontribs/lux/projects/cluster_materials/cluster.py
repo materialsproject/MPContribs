@@ -11,6 +11,7 @@ from pydantic import (
     ConfigDict,
     Field,
     StringConstraints,
+    field_validator,
     model_validator,
 )
 from pymatgen.core import Element
@@ -81,8 +82,19 @@ class Cluster(BaseModel):
         default=None,
         min_length=1,
         max_length=16,
-        description="Certified Schoenflies point-group symbol of this cluster instance; must exist in clusterPointGroups. Optional for legacy or unavailable records.",
+        description=(
+            "Certified Schoenflies point-group symbol of this cluster instance; "
+            "when supplied, must exist in clusterPointGroups. Required when "
+            "clusterMemberships is present. Legacy or unavailable records may "
+            "omit it; an empty CSV/API string is normalized to None."
+        ),
     )
+
+    @field_validator("symbol", mode="before")
+    @classmethod
+    def normalize_empty_symbol(cls, value):
+        """Restore a missing optional symbol after a blank CSV/API roundtrip."""
+        return None if value == "" else value
 
     @model_validator(mode="after")
     def validate_cluster(self) -> Cluster:
