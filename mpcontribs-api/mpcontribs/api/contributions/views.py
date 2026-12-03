@@ -89,7 +89,7 @@ class ElemFraction(ops.Operator):
                     matching.append(contrib.id)
             except Exception:
                 continue
-        return Contributions.objects(id__in=matching)
+        return queryset.filter(id__in=matching)
 
 
 ElemFractionGte = ElemFraction("gte")
