@@ -12,7 +12,7 @@ bibtexparser==1.4.4
     # via pymatgen-core
 blake3==1.0.11
     # via emmet-core
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
 cfgv==3.5.0
     # via pre-commit
@@ -34,7 +34,7 @@ emmet-core==0.88.1
     # via mpcontribs-lux (pyproject.toml)
 execnet==2.1.2
     # via pytest-xdist
-filelock==4.2.9
+filelock==4.3.0
     # via
     #   python-discovery
     #   virtualenv
@@ -234,5 +234,5 @@ uncertainties==3.2.3
     # via pymatgen-core
 urllib3==2.8.0
     # via requests
-virtualenv==21.15.5
+virtualenv==21.16.0
     # via pre-commit
