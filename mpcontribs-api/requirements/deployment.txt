@@ -80,7 +80,7 @@ cycler==0.12.1
     # via matplotlib
 dateparser==1.5.0
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-ddtrace==4.8.2
+ddtrace==4.17.0rc1
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
 debugpy==1.8.22
     # via ipykernel
@@ -295,7 +295,7 @@ numpy==2.4.6
     #   pymatgen-core
     #   scipy
     #   spglib
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.1
     # via ddtrace
 orjson==3.13.0
     # via
@@ -363,7 +363,7 @@ pymatgen==2026.10.24
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
 pymatgen-core==2026.10.31
     # via pymatgen
-pymongo==4.17.0
+pymongo==4.18.3
     # via
     #   flask-mongorest-mpcontribs
     #   mongoengine
