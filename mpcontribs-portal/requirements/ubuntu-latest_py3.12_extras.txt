@@ -53,7 +53,7 @@ contourpy==1.4.0
     # via matplotlib
 cycler==0.12.1
     # via matplotlib
-ddtrace==4.8.2
+ddtrace==4.15.6
     # via
     #   mpcontribs-portal
     #   mpcontribs-portal (pyproject.toml)
@@ -252,7 +252,7 @@ numpy==2.5.4
     #   pymatgen-core
     #   scipy
     #   spglib
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.1
     # via ddtrace
 orjson==3.13.0
     # via pymatgen-core
@@ -316,7 +316,7 @@ pymatgen==2026.10.24
     # via mpcontribs-client
 pymatgen-core==2026.10.31
     # via pymatgen
-pymongo==4.19.0
+pymongo==4.20.2
     # via mpcontribs-client
 pyparsing==3.3.3
     # via
@@ -425,7 +425,7 @@ tabulate==0.10.0
     # via pymatgen-core
 tinycss2==1.5.1
     # via bleach
-tornado==6.6
+tornado==6.6.1
     # via
     #   ipykernel
     #   jupyter-client
