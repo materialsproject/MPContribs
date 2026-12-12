@@ -48,7 +48,7 @@ contourpy==1.4.0
     # via matplotlib
 cycler==0.12.1
     # via matplotlib
-ddtrace==4.8.2
+ddtrace==4.17.0rc1
     # via mpcontribs-portal (MPContribs/mpcontribs-portal/pyproject.toml)
 debugpy==1.8.22
     # via ipykernel
@@ -357,7 +357,7 @@ sympy==1.14.0
     # via pymatgen-core
 tabulate==0.10.0
     # via pymatgen-core
-tornado==6.6.2
+tornado==6.6.1
     # via
     #   ipykernel
     #   jupyter-client
