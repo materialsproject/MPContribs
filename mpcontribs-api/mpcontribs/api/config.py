@@ -109,6 +109,14 @@ TEMPLATE = {
             which can be added to a contribution.',
         },
         {
+            "name": "references",
+            "description": "associate a DOI (literature reference) with MP \
+        materials via `mp_ids` and/or canonical `chemical_systems`. Restricted \
+        to admins and the Persson group; the contributor is recorded from the \
+        authenticated request. Submitting an existing DOI merges (unions) its \
+        `mp_ids` and `chemical_systems`.",
+        },
+        {
             "name": "notebooks",
             "description": f'are Jupyter \
         <a href="https://jupyter-notebook.readthedocs.io/en/stable/notebook.html#notebook-documents">notebook</a> \

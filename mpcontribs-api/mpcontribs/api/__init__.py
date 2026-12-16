@@ -243,6 +243,7 @@ def create_app():
         "attachments",
         "structures",
         "notebooks",
+        "references",
     ]
 
     for collection in collections:
