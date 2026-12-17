@@ -26,7 +26,7 @@ attrs==26.1.0
     # via
     #   jsonschema
     #   referencing
-backports-zstd==1.8.1
+backports-zstd==1.9.0
     # via flask-compress
 beautifulsoup4==4.15.0
     # via nbconvert
@@ -38,15 +38,15 @@ boltons==26.2.0
     # via
     #   flask-mongorest-mpcontribs
     #   mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-boto3==1.44.23
+boto3==1.45.2
     # via flask-mongorest-mpcontribs
-botocore==1.44.23
+botocore==1.45.2
     # via
     #   boto3
     #   s3transfer
 brotli==1.2.1
     # via flask-compress
-bytecode==0.19.2
+bytecode==0.19.3
     # via ddtrace
 certifi==2026.11.20
     # via requests
@@ -326,13 +326,13 @@ pillow==13.0.0
     # via matplotlib
 pint==0.26.2
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-platformdirs==4.14.10
+platformdirs==4.15.1
     # via
     #   jupyter-core
     #   pint
 plotly==7.2.0
     # via pymatgen-core
-prometheus-client==0.26.0
+prometheus-client==0.27.0
     # via
     #   jupyter-server
     #   notebook
@@ -361,7 +361,7 @@ pylatexenc==2.11
     # via bibtexparser
 pymatgen==2026.10.24
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-pymatgen-core==2026.12.3
+pymatgen-core==2026.12.15
     # via pymatgen
 pymongo==4.17.0
     # via
@@ -370,9 +370,9 @@ pymongo==4.17.0
     #   mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
 pyopenssl==26.5.1
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via
     #   arrow
     #   botocore
@@ -391,7 +391,7 @@ python-snappy==0.7.3
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
 pytz==2026.6
     # via dateparser
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   flasgger-tschaume
     #   jupyter-events
@@ -401,7 +401,7 @@ pyzmq==27.3.0
     #   jupyter-client
     #   jupyter-server
     #   notebook
-redis==8.2.0
+redis==8.2.1
     # via
     #   flask-rq2
     #   flask-sse
@@ -440,7 +440,7 @@ rq-scheduler==0.14.0
     # via flask-rq2
 ruamel-yaml==0.19.1
     # via monty
-s3transfer==0.19.3
+s3transfer==0.19.4
     # via boto3
 scipy==1.18.1
     # via
@@ -456,9 +456,8 @@ six==1.17.0
     # via
     #   flasgger-tschaume
     #   flask-sse
-    #   python-dateutil
     #   rfc3339-validator
-soupsieve==4.1.4
+soupsieve==4.1.5
     # via beautifulsoup4
 spglib==2.8.0
     # via pymatgen-core
@@ -482,7 +481,7 @@ tornado==6.6.2
     #   jupyter-server
     #   notebook
     #   terminado
-tqdm==4.70.1
+tqdm==4.70.2
     # via pymatgen-core
 traitlets==5.16.1
     # via
@@ -497,7 +496,7 @@ traitlets==5.16.1
     #   nbconvert
     #   nbformat
     #   notebook
-turbohtml==1.17.0
+turbohtml==1.17.3
     # via nbconvert
 typing-extensions==4.16.0
     # via
@@ -522,7 +521,7 @@ uncertainties==3.2.3
     #   pymatgen-core
 uri-template==1.3.0
     # via jsonschema
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   botocore
     #   requests
