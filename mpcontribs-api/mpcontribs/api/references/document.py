@@ -80,9 +80,3 @@ class References(Document):
         self.chemical_systems = sorted(
             set(normalize_chemical_system(cs) for cs in (self.chemical_systems or []))
         )
-
-        # a reference must point at something
-        if not self.mp_ids and not self.chemical_systems:
-            raise ValidationError(
-                "reference must include at least one of mp_ids or chemical_systems"
-            )
