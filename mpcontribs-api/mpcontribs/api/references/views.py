@@ -15,7 +15,7 @@ from mpcontribs.api.references.document import References
 templates = os.path.join(os.path.dirname(flask_mongorest.__file__), "templates")
 references = Blueprint("references", __name__, template_folder=templates)
 
-# only these groups may interact with the references collection (any method)
+# reads are open to any user; only these groups may write (create/update/delete)
 PERSSON_GROUP = "persson-group"
 
 
@@ -48,9 +48,12 @@ class ReferencesView(SwaggerView):
     methods = [Fetch, Create, Update, Delete, BulkFetch]
 
     def _dispatch_request(self, *args, **kwargs):
-        """Hard group gate: reject before any further processing unless the
-        requesting user is in `admin` or `persson-group`."""
-        if not self.get_groups(request) & allowed_groups():
+        """Hard group gate for writes: reject before any further processing
+        unless the requesting user is in `admin` or `persson-group`. Reads
+        (GET/HEAD) are open to any user."""
+        if request.method not in ("GET", "HEAD") and not (
+            self.get_groups(request) & allowed_groups()
+        ):
             return {"error": "Forbidden"}, "403 Forbidden"
 
         return super()._dispatch_request(*args, **kwargs)
@@ -97,7 +100,8 @@ class ReferencesView(SwaggerView):
         return bool(self.get_groups(request) & allowed_groups())
 
     def has_read_permission(self, request, qs):
-        return qs if self._in_allowed_group(request) else qs.none()
+        # References are world-readable; writes remain group-gated.
+        return qs
 
     def has_add_permission(self, request, obj):
         return self._in_allowed_group(request)
