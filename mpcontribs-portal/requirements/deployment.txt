@@ -54,7 +54,7 @@ debugpy==1.8.22
     # via ipykernel
 defusedxml==0.7.1
     # via nbconvert
-django==3.2.25
+django==5.2.20
     # via
     #   django-extensions
     #   django-settings-file
