@@ -52,8 +52,10 @@ source tables rather than repeated in membership rows.
 ## Optional symbols and availability
 
 Legacy or unavailable records may omit memberships and `Cluster.symbol`. An
-empty CSV/API symbol string is normalized to `None`; non-empty symbols retain
-their length constraints and must occur in `clusterPointGroups`.
+empty CSV/API symbol string or pandas missing scalar (`NaN`, `pd.NA`, `NaT`)
+is normalized to `None`. This supports default CSV parsing and nullable string
+columns. Non-empty symbols retain their length constraints and must occur in
+`clusterPointGroups`.
 
 When memberships are supplied, `coreStructureId` and a non-null symbol on every
 cluster are required. The symbols must cover the source point-group rows,
