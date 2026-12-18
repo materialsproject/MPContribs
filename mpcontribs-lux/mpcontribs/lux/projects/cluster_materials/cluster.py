@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from typing import Annotated
 
+import pandas as pd
 from emmet.core.mpid import MPID
 from pydantic import (
     AfterValidator,
@@ -11,6 +12,7 @@ from pydantic import (
     ConfigDict,
     Field,
     StringConstraints,
+    field_validator,
     model_validator,
 )
 from pymatgen.core import Element
@@ -76,6 +78,27 @@ class Cluster(BaseModel):
             "cluster images."
         )
     )
+
+    symbol: str | None = Field(
+        default=None,
+        min_length=1,
+        max_length=16,
+        description=(
+            "Certified Schoenflies point-group symbol of this cluster instance; "
+            "when supplied, must exist in clusterPointGroups. Required when "
+            "clusterMemberships is present. Legacy or unavailable records may "
+            "omit it; empty CSV/API strings and pandas missing scalars are "
+            "normalized to None."
+        ),
+    )
+
+    @field_validator("symbol", mode="before")
+    @classmethod
+    def normalize_empty_symbol(cls, value):
+        """Restore optional symbols from blank strings or pandas missing scalars."""
+        if pd.api.types.is_scalar(value) and pd.isna(value):
+            return None
+        return None if isinstance(value, str) and value == "" else value
 
     @model_validator(mode="after")
     def validate_cluster(self) -> Cluster:
