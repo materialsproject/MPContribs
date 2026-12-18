@@ -213,7 +213,7 @@ numpy==2.4.6
     #   pymatgen-core
     #   scipy
     #   spglib
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.2
     # via ddtrace
 orjson==3.13.0
     # via pymatgen-core
@@ -373,7 +373,7 @@ terminado==0.18.1
     #   jupyter-server-terminals
 tinycss2==1.5.1
     # via bleach
-tornado==6.6
+tornado==6.6.1
     # via
     #   ipykernel
     #   jupyter-client
