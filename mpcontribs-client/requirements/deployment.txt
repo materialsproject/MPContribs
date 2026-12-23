@@ -136,7 +136,7 @@ pillow==13.0.0
     # via matplotlib
 pint==0.26.2
     # via mpcontribs-client (MPContribs/mpcontribs-client/pyproject.toml)
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via pint
 plotly==7.2.0
     # via
@@ -150,7 +150,7 @@ ptyprocess==0.7.0
     # via pexpect
 pure-eval==0.2.4
     # via stack-data
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   ipython
     #   ipython-pygments-lexers

@@ -54,7 +54,7 @@ cycler==0.12.1
     # via matplotlib
 ddtrace==4.8.2
     # via -r MPContribs/mpcontribs-kernel-gateway/requirements.in
-debugpy==1.8.22
+debugpy==1.8.23
     # via ipykernel
 defusedxml==0.7.1
     # via nbconvert
@@ -142,7 +142,7 @@ jupyter-events==0.12.1
     # via jupyter-server
 jupyter-kernel-gateway==3.0.1
     # via -r MPContribs/mpcontribs-kernel-gateway/requirements.in
-jupyter-server==2.21.2
+jupyter-server==2.21.3
     # via jupyter-kernel-gateway
 jupyter-server-terminals==0.5.4
     # via jupyter-server
@@ -214,7 +214,7 @@ numpy==2.4.6
     #   pymatgen-core
     #   scipy
     #   spglib
-opentelemetry-api==1.46.1
+opentelemetry-api==1.46.2
     # via ddtrace
 orjson==3.13.0
     # via pymatgen-core
@@ -244,7 +244,7 @@ pillow==13.0.0
     # via matplotlib
 pint==0.26.2
     # via mpcontribs-client
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via
     #   choreographer
     #   jupyter-core
@@ -269,7 +269,7 @@ pure-eval==0.2.4
     # via stack-data
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   ipython
     #   ipython-pygments-lexers
@@ -355,7 +355,7 @@ six==1.17.0
     #   bravado
     #   bravado-core
     #   rfc3339-validator
-soupsieve==4.1.5
+soupsieve==4.1.6
     # via beautifulsoup4
 spglib==2.8.0
     # via pymatgen-core
@@ -398,7 +398,7 @@ traitlets==5.16.1
     #   nbclient
     #   nbconvert
     #   nbformat
-turbohtml==1.17.3
+turbohtml==1.17.5
     # via nbconvert
 typing-extensions==4.16.0
     # via

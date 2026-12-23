@@ -38,9 +38,9 @@ boltons==26.2.0
     # via
     #   flask-mongorest-mpcontribs
     #   mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-boto3==1.45.2
+boto3==1.45.7
     # via flask-mongorest-mpcontribs
-botocore==1.45.2
+botocore==1.45.7
     # via
     #   boto3
     #   s3transfer
@@ -66,7 +66,7 @@ comm==0.2.3
     # via ipykernel
 contourpy==1.4.0
     # via matplotlib
-cramjam==2.15.0
+cramjam==2.15.1
     # via python-snappy
 crontab==1.0.5
     # via rq-scheduler
@@ -80,7 +80,7 @@ dateparser==1.5.1
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
 ddtrace==4.8.2
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-debugpy==1.8.22
+debugpy==1.8.23
     # via ipykernel
 defusedxml==0.7.1
     # via nbconvert
@@ -204,7 +204,7 @@ jupyter-core==5.9.1
     #   notebook
 jupyter-events==0.12.1
     # via jupyter-server
-jupyter-server==2.21.2
+jupyter-server==2.21.3
     # via notebook-shim
 jupyter-server-terminals==0.5.4
     # via jupyter-server
@@ -293,7 +293,7 @@ numpy==2.4.6
     #   pymatgen-core
     #   scipy
     #   spglib
-opentelemetry-api==1.46.1
+opentelemetry-api==1.46.2
     # via ddtrace
 orjson==3.13.0
     # via
@@ -326,7 +326,7 @@ pillow==13.0.0
     # via matplotlib
 pint==0.26.2
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via
     #   jupyter-core
     #   pint
@@ -352,7 +352,7 @@ pure-eval==0.2.4
     # via stack-data
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   ipython
     #   ipython-pygments-lexers
@@ -411,7 +411,7 @@ referencing==0.37.0
     #   jsonschema
     #   jsonschema-specifications
     #   jupyter-events
-regex==2026.12.10
+regex==2026.12.19
     # via dateparser
 requests==2.34.2
     # via
@@ -440,7 +440,7 @@ rq-scheduler==0.14.0
     # via flask-rq2
 ruamel-yaml==0.19.1
     # via monty
-s3transfer==0.19.4
+s3transfer==0.19.5
     # via boto3
 scipy==1.18.1
     # via
@@ -457,7 +457,7 @@ six==1.17.0
     #   flasgger-tschaume
     #   flask-sse
     #   rfc3339-validator
-soupsieve==4.1.5
+soupsieve==4.1.6
     # via beautifulsoup4
 spglib==2.8.0
     # via pymatgen-core
@@ -496,7 +496,7 @@ traitlets==5.16.1
     #   nbconvert
     #   nbformat
     #   notebook
-turbohtml==1.17.3
+turbohtml==1.17.5
     # via nbconvert
 typing-extensions==4.16.0
     # via
