@@ -38,9 +38,9 @@ boltons==26.2.0
     # via
     #   flask-mongorest-mpcontribs
     #   mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-boto3==1.45.7
+boto3==1.45.8
     # via flask-mongorest-mpcontribs
-botocore==1.45.7
+botocore==1.45.8
     # via
     #   boto3
     #   s3transfer
@@ -178,7 +178,7 @@ joblib==1.6.0
     # via pymatgen-core
 json2html==1.3.0
     # via mpcontribs-api (MPContribs/mpcontribs-api/pyproject.toml)
-jsonpointer==3.12
+jsonpointer==3.13
     # via jsonschema
 jsonschema[format-nongpl]==4.26.0
     # via
@@ -330,7 +330,7 @@ platformdirs==4.16.0
     # via
     #   jupyter-core
     #   pint
-plotly==7.2.0
+plotly==7.3.0
     # via pymatgen-core
 prometheus-client==0.27.0
     # via
@@ -411,7 +411,7 @@ referencing==0.37.0
     #   jsonschema
     #   jsonschema-specifications
     #   jupyter-events
-regex==2026.12.19
+regex==2026.12.23
     # via dateparser
 requests==2.34.2
     # via
@@ -427,7 +427,7 @@ rfc3986-validator==0.1.1
     #   jupyter-events
 rfc3987-syntax==1.1.0
     # via jsonschema
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   jsonschema
     #   referencing
